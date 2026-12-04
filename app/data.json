@@ -1,0 +1,28 @@
+[
+  {
+    "id": "CL-101",
+    "text": "Policy: P-100\nIncident: water damage\nClaimant: Sample A",
+    "documents": [
+      "claim_form"
+    ],
+    "urgent": true
+  },
+  {
+    "id": "CL-102",
+    "text": "Policy: P-200\nIncident: vehicle damage\nClaimant: Sample B",
+    "documents": [
+      "claim_form",
+      "incident_report",
+      "photos"
+    ],
+    "urgent": false
+  },
+  {
+    "id": "CL-103",
+    "text": "Policy: P-100\nIncident: water damage\nClaimant: Sample A",
+    "documents": [
+      "claim_form"
+    ],
+    "urgent": false
+  }
+]
